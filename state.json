@@ -1,8 +1,8 @@
 {
   "GBPUSD": null,
   "EURUSD": null,
-  "AUDUSD": null,
-  "NZDUSD": null,
+  "AUDUSD": "high",
+  "NZDUSD": "high",
   "USDCAD": null,
   "USDCHF": null,
   "USDJPY": null,
