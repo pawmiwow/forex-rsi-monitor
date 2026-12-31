@@ -1,11 +1,11 @@
 {
   "GBPUSD": null,
-  "EURUSD": null,
+  "EURUSD": "low",
   "AUDUSD": null,
   "NZDUSD": null,
   "USDCAD": null,
   "USDCHF": null,
-  "USDJPY": null,
+  "USDJPY": "high",
   "EURJPY": null,
   "AUDCHF": null,
   "CHFJPY": null,
